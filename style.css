@@ -18,3 +18,9 @@ a.store{display:inline-block;padding:.5em 1em;border-radius:999px;background:#0a
 a.store:hover{background:#0066cc}
 
 code{font-family:ui-monospace,Menlo,monospace;font-size:.92em;background:rgba(127,127,127,.15);padding:.1em .3em;border-radius:4px}
+
+.shots{display:flex;gap:14px;overflow-x:auto;margin:20px 0;padding-bottom:6px}
+.shots img{width:220px;height:auto;border-radius:18px;flex:none}
+ol{padding-left:1.3em}
+.cta{margin:28px 0}
+.more a{display:block;margin:0 0 8px}
